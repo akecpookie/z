@@ -1,0 +1,18 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.inFolder("neural networks")
+        - file.name != "nn notes.base"
+    groupBy:
+      property: file.folder
+      direction: ASC
+  - type: table
+    name: Neural Network
+    filters:
+      and:
+        - file.folder.contains("neural networks")
+    groupBy:
+      property: file.folder
+      direction: ASC

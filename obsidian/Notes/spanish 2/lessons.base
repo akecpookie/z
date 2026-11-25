@@ -1,0 +1,22 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.folder.contains("spanish 2")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    groupOrder:
+      - spanish 2/lesson 1
+      - spanish 2/lesson 2
+      - spanish 2/lesson 3
+      - spanish 2/lesson 4
+  - type: table
+    name: spanish 2
+    filters:
+      and:
+        - file.folder.contains("spanish 2/")
+    groupBy:
+      property: file.folder
+      direction: ASC
